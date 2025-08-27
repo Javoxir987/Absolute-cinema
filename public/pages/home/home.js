@@ -1,17 +1,16 @@
-import { MyInput } from "src/shared/ui/Myinput";
-import { regester } from "/src/entities/user/api";
+import { MyInput } from "/src/shared/ui/MyInput";
+import { register } from "/src/entities/user/api";
 import { User } from "/src/entities/user/model";
 
+const app = document.querySelector("#app")
+
 export function init() {
-  const user = new User("Java", "java4445", "java@gmail.com", "samurai", "Javoxir Fayzullayev")
+  const user = new User("farikkm", "1234", "email@gmail.com", "samurai", "Fariz Mirzayev");
 
-  regester(user);
-  console.log(  regester(user));
-  
+  console.log(user)
+  console.log(register(user));
 
-  console.log(user);
-
-  const usernameInput = MyInput("username", "text", "Username", "/icon/user.svg");
+  const usernameInput = MyInput("username", "text", "Username", "/icons/username.svg");
 
   document.body.appendChild(usernameInput);
 }
